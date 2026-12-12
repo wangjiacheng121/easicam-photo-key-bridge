@@ -1,0 +1,13 @@
+SHA256 清单（本地 binaries/ 二进制成果，仅供核对，文件本身不上传 GitHub）
+
+78312310d9ae18ea5476473e80c5421060d6fd070faf2e93c38f0cf7e4033385  EasiCamera.Business.dll.orig
+f7e752c2a06bf27db01ff4dc5aae1ff2190290b79a4381a81759b6dcc75b2941  EasiCamera.Business.dll.patched
+bbcfbd3749f53b0e43595a78a662897541eaf06d8a870f38112b1619f83c95d8  EasiCamera.Business.dll.photobridge
+bbcfbd3749f53b0e43595a78a662897541eaf06d8a870f38112b1619f83c95d8  EasiCamera.Business.dll.bridge
+
+说明：
+- .orig            原版 EasiCamera.Business.dll（EasiCamera 2.1.0.4352）
+- .patched         阶段一补丁：仅把 MethodDef rid=105 换成 ret，隐藏「按键失效」弹窗
+- .photobridge     阶段二补丁：创维 0x1986/0x1119 拍照键协议转换（已部署到安装目录）
+- .bridge          bridge_patch.py --preset skyworth 重新生成，与 .photobridge 完全一致，
+                   证明参数化生成器可无损复现原始成果

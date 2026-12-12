@@ -1,0 +1,40 @@
+{
+  "_readme": "预设参数库。auto_bridge.py 自动推断的结果会写入 config/last_bridge.json；bridge_patch.py 可用 --preset NAME 或 --spec FILE 读取。sig 是按下帧剥掉 report id 后的前 3 字节，不是原始帧的前 3 字节。",
+  "_fields": {
+    "vid": "展台按键 HID 设备的 Vendor ID（十进制或 0x 十六进制）",
+    "pid": "Product ID",
+    "sig": "[C0, C1, C2]，对应补丁后 DataProcess 判定的 data[0]/data[1]/data[2]；C2 只能是 0..8",
+    "key": "希沃 HidMessage 枚举值，5 = Key5 = hw_captureImage 拍照",
+    "report_length": "input report 字节数（含 report id），仅作记录",
+    "frame_hex": "拍照键按下时的完整 input report（含 report id），用于回放验证",
+    "baseline_hex": "空闲/松开帧，用于确认不会误触发"
+  },
+  "presets": {
+    "skyworth": {
+      "name": "创维 Skyworth 视频展台（2026-11-06 实测）",
+      "vid": 6534,
+      "vid_hex": "0x1986",
+      "pid": 4377,
+      "pid_hex": "0x1119",
+      "sig": [17, 0, 0],
+      "key": 5,
+      "report_length": 23,
+      "frame_hex": "00 11 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+      "baseline_hex": "00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+      "source": "capture_all_signals.py --seconds 120（第二轮，36 帧，HID 直读 + Raw Input 双通道一致）",
+      "note": "HidLibrary 剥掉 report id(0x00) 后，按下帧为 11 00 00...，故 sig=[0x11,0x00,0x00]。松开帧全零，data[0]!=0x11 被丢弃。"
+    },
+    "template": {
+      "name": "自定义展台模板（请按捕获结果填写）",
+      "vid": 0,
+      "pid": 0,
+      "sig": [0, 0, 0],
+      "key": 5,
+      "report_length": 8,
+      "frame_hex": "00 00 00 00 00 00 00 00",
+      "baseline_hex": "00 00 00 00 00 00 00 00",
+      "source": "manual",
+      "note": "示例占位，不要直接用于生成补丁；推荐直接用 auto_bridge.py 自动推断。"
+    }
+  }
+}

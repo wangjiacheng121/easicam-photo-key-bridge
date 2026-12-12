@@ -1,0 +1,535 @@
+{
+  "purpose": "创维展台拍照键：全通道输入信号捕获（无需设备序号）",
+  "captured_at": "2026-11-06T21:47:59",
+  "duration_seconds": 120.3,
+  "channels": {
+    "hid_interfaces_total": 48,
+    "hid_interfaces_opened": 32,
+    "raw_input_usage_tlcs": [
+      "0x0001/0x02",
+      "0x0001/0x04",
+      "0x0001/0x06",
+      "0x0001/0x0C",
+      "0x0001/0x0D",
+      "0x0001/0x80",
+      "0x000B/0x01",
+      "0x000C/0x01",
+      "0x000D/0x0E",
+      "0xFF00/0x00",
+      "0xFF00/0x01",
+      "0xFF00/0x02",
+      "0xFF00/0x85",
+      "0xFFB3/0x10",
+      "0xFFFF/0x00"
+    ]
+  },
+  "hid_device_list": [
+    {
+      "index": 1,
+      "openable": true,
+      "vid": 32903,
+      "pid": 2590,
+      "version": 512,
+      "manufacturer": "",
+      "product": "",
+      "usage_page": 12,
+      "usage": 1,
+      "input_report_length": 2,
+      "label": "消费类控制(多媒体键)"
+    },
+    {
+      "index": 2,
+      "openable": true,
+      "vid": 8183,
+      "pid": 3891,
+      "version": 1360,
+      "manufacturer": "cvte",
+      "product": "Built-in Audio",
+      "usage_page": 12,
+      "usage": 1,
+      "input_report_length": 15,
+      "label": "消费类控制(多媒体键)"
+    },
+    {
+      "index": 3,
+      "openable": true,
+      "vid": 1118,
+      "pid": 0,
+      "version": 0,
+      "manufacturer": "",
+      "product": "",
+      "usage_page": 12,
+      "usage": 1,
+      "input_report_length": 2,
+      "label": "消费类控制(多媒体键)"
+    },
+    {
+      "index": 4,
+      "openable": true,
+      "vid": 8183,
+      "pid": 1329,
+      "version": 1,
+      "manufacturer": "Smart Camera",
+      "product": "Smart Camera",
+      "usage_page": 65280,
+      "usage": 133,
+      "input_report_length": 64,
+      "label": "厂商自定义"
+    },
+    {
+      "index": 5,
+      "openable": true,
+      "vid": 1118,
+      "pid": 0,
+      "version": 0,
+      "manufacturer": "",
+      "product": "",
+      "usage_page": 1,
+      "usage": 128,
+      "input_report_length": 2,
+      "label": ""
+    },
+    {
+      "index": 6,
+      "openable": true,
+      "vid": 32903,
+      "pid": 2590,
+      "version": 512,
+      "manufacturer": "",
+      "product": "",
+      "usage_page": 65459,
+      "usage": 16,
+      "input_report_length": 2,
+      "label": "厂商自定义"
+    },
+    {
+      "index": 7,
+      "openable": false,
+      "error": 32
+    },
+    {
+      "index": 8,
+      "openable": true,
+      "vid": 32903,
+      "pid": 2590,
+      "version": 512,
+      "manufacturer": "",
+      "product": "",
+      "usage_page": 65459,
+      "usage": 16,
+      "input_report_length": 2,
+      "label": "厂商自定义"
+    },
+    {
+      "index": 9,
+      "openable": true,
+      "vid": 32903,
+      "pid": 2590,
+      "version": 512,
+      "manufacturer": "",
+      "product": "",
+      "usage_page": 1,
+      "usage": 13,
+      "input_report_length": 5,
+      "label": ""
+    },
+    {
+      "index": 10,
+      "openable": false,
+      "error": 5
+    },
+    {
+      "index": 11,
+      "openable": true,
+      "vid": 32903,
+      "pid": 2590,
+      "version": 512,
+      "manufacturer": "",
+      "product": "",
+      "usage_page": 12,
+      "usage": 1,
+      "input_report_length": 2,
+      "label": "消费类控制(多媒体键)"
+    },
+    {
+      "index": 12,
+      "openable": false,
+      "error": 5
+    },
+    {
+      "index": 13,
+      "openable": true,
+      "vid": 32903,
+      "pid": 2590,
+      "version": 512,
+      "manufacturer": "",
+      "product": "",
+      "usage_page": 12,
+      "usage": 1,
+      "input_report_length": 2,
+      "label": "消费类控制(多媒体键)"
+    },
+    {
+      "index": 14,
+      "openable": false,
+      "error": 5
+    },
+    {
+      "index": 15,
+      "openable": false,
+      "error": 5
+    },
+    {
+      "index": 16,
+      "openable": true,
+      "vid": 32903,
+      "pid": 2590,
+      "version": 512,
+      "manufacturer": "",
+      "product": "",
+      "usage_page": 12,
+      "usage": 1,
+      "input_report_length": 2,
+      "label": "消费类控制(多媒体键)"
+    },
+    {
+      "index": 17,
+      "openable": true,
+      "vid": 32903,
+      "pid": 2590,
+      "version": 512,
+      "manufacturer": "",
+      "product": "",
+      "usage_page": 12,
+      "usage": 1,
+      "input_report_length": 2,
+      "label": "消费类控制(多媒体键)"
+    },
+    {
+      "index": 18,
+      "openable": false,
+      "error": 32
+    },
+    {
+      "index": 19,
+      "openable": false,
+      "error": 32
+    },
+    {
+      "index": 20,
+      "openable": true,
+      "vid": 32903,
+      "pid": 2590,
+      "version": 512,
+      "manufacturer": "",
+      "product": "",
+      "usage_page": 65459,
+      "usage": 16,
+      "input_report_length": 2,
+      "label": "厂商自定义"
+    },
+    {
+      "index": 21,
+      "openable": true,
+      "vid": 6534,
+      "pid": 4377,
+      "version": 512,
+      "manufacturer": "",
+      "product": "",
+      "usage_page": 65280,
+      "usage": 1,
+      "input_report_length": 23,
+      "label": "厂商自定义"
+    },
+    {
+      "index": 22,
+      "openable": true,
+      "vid": 31,
+      "pid": 47644,
+      "version": 1,
+      "manufacturer": "DJP Inc.",
+      "product": "Virtual Multitouch Device",
+      "usage_page": 13,
+      "usage": 14,
+      "input_report_length": 0,
+      "label": ""
+    },
+    {
+      "index": 23,
+      "openable": false,
+      "error": 5
+    },
+    {
+      "index": 24,
+      "openable": false,
+      "error": 5
+    },
+    {
+      "index": 25,
+      "openable": true,
+      "vid": 8183,
+      "pid": 3891,
+      "version": 1360,
+      "manufacturer": "cvte",
+      "product": "HID Interface",
+      "usage_page": 65280,
+      "usage": 0,
+      "input_report_length": 64,
+      "label": "厂商自定义"
+    },
+    {
+      "index": 26,
+      "openable": false,
+      "error": 32
+    },
+    {
+      "index": 27,
+      "openable": true,
+      "vid": 8183,
+      "pid": 3891,
+      "version": 1360,
+      "manufacturer": "cvte",
+      "product": "HID Interface",
+      "usage_page": 65280,
+      "usage": 0,
+      "input_report_length": 64,
+      "label": "厂商自定义"
+    },
+    {
+      "index": 28,
+      "openable": true,
+      "vid": 31,
+      "pid": 47644,
+      "version": 1,
+      "manufacturer": "DJP Inc.",
+      "product": "Virtual Multitouch Device",
+      "usage_page": 1,
+      "usage": 4,
+      "input_report_length": 9,
+      "label": ""
+    },
+    {
+      "index": 29,
+      "openable": false,
+      "error": 5
+    },
+    {
+      "index": 30,
+      "openable": true,
+      "vid": 32903,
+      "pid": 2590,
+      "version": 512,
+      "manufacturer": "",
+      "product": "",
+      "usage_page": 1,
+      "usage": 12,
+      "input_report_length": 2,
+      "label": ""
+    },
+    {
+      "index": 31,
+      "openable": true,
+      "vid": 8183,
+      "pid": 3891,
+      "version": 1360,
+      "manufacturer": "cvte",
+      "product": "Built-in Audio",
+      "usage_page": 65535,
+      "usage": 0,
+      "input_report_length": 512,
+      "label": "厂商自定义"
+    },
+    {
+      "index": 32,
+      "openable": false,
+      "error": 32
+    },
+    {
+      "index": 33,
+      "openable": true,
+      "vid": 32903,
+      "pid": 2590,
+      "version": 512,
+      "manufacturer": "",
+      "product": "",
+      "usage_page": 1,
+      "usage": 128,
+      "input_report_length": 2,
+      "label": ""
+    },
+    {
+      "index": 34,
+      "openable": true,
+      "vid": 31,
+      "pid": 47644,
+      "version": 1,
+      "manufacturer": "DJP Inc.",
+      "product": "Virtual Multitouch Device",
+      "usage_page": 65280,
+      "usage": 1,
+      "input_report_length": 65,
+      "label": "厂商自定义"
+    },
+    {
+      "index": 35,
+      "openable": true,
+      "vid": 8183,
+      "pid": 3891,
+      "version": 1360,
+      "manufacturer": "cvte",
+      "product": "HID Interface",
+      "usage_page": 13,
+      "usage": 14,
+      "input_report_length": 0,
+      "label": ""
+    },
+    {
+      "index": 36,
+      "openable": true,
+      "vid": 32903,
+      "pid": 2590,
+      "version": 512,
+      "manufacturer": "",
+      "product": "",
+      "usage_page": 1,
+      "usage": 128,
+      "input_report_length": 2,
+      "label": ""
+    },
+    {
+      "index": 37,
+      "openable": true,
+      "vid": 31,
+      "pid": 47644,
+      "version": 1,
+      "manufacturer": "DJP Inc.",
+      "product": "Virtual Multitouch Device",
+      "usage_page": 65280,
+      "usage": 2,
+      "input_report_length": 33,
+      "label": "厂商自定义"
+    },
+    {
+      "index": 38,
+      "openable": false,
+      "error": 32
+    },
+    {
+      "index": 39,
+      "openable": true,
+      "vid": 32903,
+      "pid": 2590,
+      "version": 512,
+      "manufacturer": "",
+      "product": "",
+      "usage_page": 1,
+      "usage": 128,
+      "input_report_length": 2,
+      "label": ""
+    },
+    {
+      "index": 40,
+      "openable": false,
+      "error": 32
+    },
+    {
+      "index": 41,
+      "openable": true,
+      "vid": 8183,
+      "pid": 3891,
+      "version": 1360,
+      "manufacturer": "cvte",
+      "product": "HID Interface",
+      "usage_page": 12,
+      "usage": 1,
+      "input_report_length": 3,
+      "label": "消费类控制(多媒体键)"
+    },
+    {
+      "index": 42,
+      "openable": false,
+      "error": 32
+    },
+    {
+      "index": 43,
+      "openable": true,
+      "vid": 32903,
+      "pid": 2590,
+      "version": 512,
+      "manufacturer": "",
+      "product": "",
+      "usage_page": 12,
+      "usage": 1,
+      "input_report_length": 2,
+      "label": "消费类控制(多媒体键)"
+    },
+    {
+      "index": 44,
+      "openable": true,
+      "vid": 8183,
+      "pid": 3891,
+      "version": 1360,
+      "manufacturer": "cvte",
+      "product": "Built-in Audio",
+      "usage_page": 11,
+      "usage": 1,
+      "input_report_length": 2,
+      "label": ""
+    },
+    {
+      "index": 45,
+      "openable": true,
+      "vid": 32903,
+      "pid": 2590,
+      "version": 512,
+      "manufacturer": "",
+      "product": "",
+      "usage_page": 12,
+      "usage": 1,
+      "input_report_length": 2,
+      "label": "消费类控制(多媒体键)"
+    },
+    {
+      "index": 46,
+      "openable": false,
+      "error": 32
+    },
+    {
+      "index": 47,
+      "openable": true,
+      "vid": 32903,
+      "pid": 2590,
+      "version": 512,
+      "manufacturer": "",
+      "product": "",
+      "usage_page": 12,
+      "usage": 1,
+      "input_report_length": 2,
+      "label": "消费类控制(多媒体键)"
+    },
+    {
+      "index": 48,
+      "openable": true,
+      "vid": 32903,
+      "pid": 2590,
+      "version": 512,
+      "manufacturer": "",
+      "product": "",
+      "usage_page": 12,
+      "usage": 1,
+      "input_report_length": 2,
+      "label": "消费类控制(多媒体键)"
+    }
+  ],
+  "dropped_frames": {},
+  "seewo_expectation": {
+    "frame": "BB CC 01 05",
+    "meaning": "0xBB 0xCC 固定头 + 0x01 按键事件 + 0x05 Key5=拍照",
+    "whitelist_vid": "0x1FF7",
+    "source": "EasiCamera.Business.dll CommonHidComponent.DataProcess"
+  },
+  "devices": [],
+  "photo_key_candidates": [],
+  "signals_total": 0,
+  "next_step": "从 photo_key_candidates 中确认创维拍照帧，改写为 BB CC 01 05 并满足 VID/PID 白名单"
+}

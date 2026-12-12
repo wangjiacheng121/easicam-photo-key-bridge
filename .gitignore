@@ -1,0 +1,36 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ---- 第三方专有二进制：不上传 GitHub ----
+# EasiCamera.Business.dll 及其补丁版属于希沃/CVTE 专有程序集的衍生二进制，
+# 仓库只保存「生成补丁的脚本」和参数配置。本地 binaries/ 仍保留完整成果。
+binaries/*.dll
+binaries/*.orig
+binaries/*.patched
+binaries/*.photobridge
+binaries/*.bridge
+binaries/installed_backup_*.dll
+*.zip
+
+# ---- 运行时产物 ----
+config/last_bridge.json
+evidence/auto_capture_raw.log
+evidence/auto_capture_report.json
+src/all_signals_capture.json
+src/all_signals_raw.log
+src/photo_key_capture.json
+src/photo_key_raw.log
+
+# ---- 反编译中间产物 / 工具包（仅本地保留）----
+tools/
+decompiled*/
+*.nupkg
+*.pdb
+
+# ---- 系统 ----
+Thumbs.db
+.DS_Store

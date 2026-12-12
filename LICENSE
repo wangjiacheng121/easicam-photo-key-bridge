@@ -1,0 +1,40 @@
+MIT License
+
+Copyright (c) 2026 easicam-photo-key-bridge contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+Additional notice / 附加声明（不属于 MIT 条款，但同样适用）
+
+1. 本仓库【不包含】希沃/CVTE EasiCamera、创维展台或任何第三方的专有源代码、
+   固件、DLL 二进制或反编译产物。仓库中只有本项目自行编写的脚本、参数配置、
+   技术说明文档，以及不含个人信息的 HID 原始报文日志。
+   .gitignore 明确排除了 binaries/*.dll 与反编译中间产物。
+
+2. 使用本工具前，你必须自行持有合法的希沃视频展台软件与展台硬件副本。
+   本工具只在你自己的设备上生成兼容性补丁，不分发任何修改后的第三方程序。
+
+3. 修改第三方软件可能违反其最终用户许可协议或使保修失效；补丁会影响软件的
+   按键检测行为。请在了解并接受该风险的前提下使用，并自行做好原版备份
+   （auto_bridge.py 部署时会自动备份）。
+
+4. 本项目仅用于个人设备的互操作性修复与技术学习，不提供任何商业支持，
+   也不代表希沃/CVTE 或展台厂商的立场。相关商标归各自所有者所有。
+-------------------------------------------------------------------------------

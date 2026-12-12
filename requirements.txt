@@ -1,0 +1,6 @@
+# 仅补丁生成/校验需要（dnfile 解析 .NET 元数据，dncil 反汇编 IL）
+# 捕获脚本为纯 ctypes 实现，零第三方依赖。
+# 国内网络若 pypi.org 超时，可用镜像：
+#   python -m pip install -i https://pypi.tuna.tsinghua.edu.cn/simple -r requirements.txt
+dnfile>=0.18.0
+dncil>=1.0.2
